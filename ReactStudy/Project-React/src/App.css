@@ -1,7 +1,7 @@
-.FilmCard{
+.FilmCard {
   background: crimson;
   color: gold;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-style: italic;
   flex-basis: calc(33.33% - 10px);
   border-radius: 46px;
@@ -10,10 +10,10 @@
   width: 14vh;
   height: fit-content;
 }
-.high-rating{
+.high-rating {
   background: gold;
   color: crimson;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-style: italic;
   flex-basis: calc(33.33% - 10px);
   border-radius: 46px;
@@ -23,47 +23,44 @@
   height: fit-content;
 }
 
-.FilmMain{
+.FilmMain {
   display: flex;
   flex-direction: row;
-  flex-wrap: wrap;    
-  gap: 10px;   
+  flex-wrap: wrap;
+  gap: 10px;
 }
-.search-container{
+.search-container {
   margin: 10px;
 }
-.Спокойный{
+.Спокойный {
   background: green;
   border-radius: 28px;
   border: 2px solid green;
   color: white;
   width: fit-content;
 }
-.Радостный{
+.Радостный {
   background: blueviolet;
   border-radius: 28px;
   border: 2px solid blueviolet;
   color: white;
   width: fit-content;
-
 }
-.Спит{
+.Спит {
   background: blue;
   border-radius: 28px;
   border: 2px solid blue;
   color: white;
   width: fit-content;
-
 }
-.Отдохнувший{
+.Отдохнувший {
   background: red;
   border-radius: 28px;
   border: 2px solid red;
   color: white;
   width: fit-content;
-
 }
-button{
+button {
   color: white;
   margin: 6px;
   font-size: medium;
@@ -72,7 +69,7 @@ button{
   border-radius: 28px;
   padding: 6px;
 }
-.Info{
+.Info {
   color: white;
   font-weight: 20;
   background: cornflowerblue;
@@ -80,28 +77,28 @@ button{
   padding: 2px;
 }
 
-.GoTo{
+.GoTo {
   background: ghostwhite;
 }
-.clear{
-text-decoration: none;
-color: green;
-font-weight: 600;
+.clear {
+  text-decoration: none;
+  color: green;
+  font-weight: 600;
 }
-body{
+body {
   background: antiquewhite;
 }
-input{
+input {
   background: whitesmoke;
   padding: 8px;
   border-radius: 34px;
   margin: 6px;
   color: red;
 }
-.userCard{
+.userCard {
   background: yellowgreen;
   color: black;
-  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-style: italic;
   flex-basis: calc(33.33% - 10px);
   border-radius: 46px;
@@ -112,14 +109,14 @@ input{
   height: fit-content;
   transition: all 3s;
 }
-.userCard:hover{
+.userCard:hover {
   color: white;
   box-shadow: 16px 14px 20px yellow;
 }
-.AnimeApi{
+.AnimeApi {
   background-color: white;
   border-radius: 40px;
   padding: 8px;
   margin: 20px;
   text-align: center;
-} 
+}

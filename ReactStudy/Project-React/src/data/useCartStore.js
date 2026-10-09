@@ -1,22 +1,23 @@
 import { create } from "zustand";
-import {devtools} from "zustand/middleware"
+import { devtools } from "zustand/middleware";
 
-export const useCartStore = create(devtools((set) => ({
+export const useCartStore = create(
+  devtools((set) => ({
     carts: [],
     title: "123",
-    
+
     addToCart: (cart) => {
-        set((state) => {
-            const new_carts = [...state.carts, cart]
-            console.log(state.carts)
-            return ({
-                carts: new_carts,
-                title: `241`
-            })
-        })
+      set((state) => {
+        const new_carts = [...state.carts, cart];
+        console.log(state.carts);
+        return {
+          carts: new_carts,
+          title: `241`,
+        };
+      });
     },
-    
-})))
+  })),
+);
 
 // () => ({
 
@@ -30,7 +31,7 @@ export const useCartStore = create(devtools((set) => ({
 //             asds...
 //             console.log()..,
 //             return ({
-                
+
 //             })
 //         })
 //     }

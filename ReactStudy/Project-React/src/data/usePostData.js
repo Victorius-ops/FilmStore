@@ -1,6 +1,4 @@
 import { create } from "zustand";
-import {devtools} from "zustand/middleware"
+import { devtools } from "zustand/middleware";
 
-export const PostData = create(devtools((set) => ({
-    
-})))
+export const PostData = create(devtools((set) => ({})));
