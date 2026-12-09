@@ -70,14 +70,16 @@ function UserDetails() {
 
   return (
     <>
+    <div className="userDetails">
       <h3>Имя: {user.name}</h3>
       <h4>City: {user.address.city}</h4>
       <h5>Email: {user.email}</h5>
-      <p>Phone {user.phone}</p>
-      <p>Website {user.website}</p>
-      <p>Company {user.company.name}</p>
+      <p>Phone: {user.phone}</p>
+      <p>Website: {user.website}</p>
+      <p>Company: {user.company.name}</p>
       <Link to="/Users">Назад</Link>
+      </div>
     </>
-  );
+  )
 }
 export default UserDetails;

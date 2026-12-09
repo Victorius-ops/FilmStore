@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Product 1",
+    "quantity": 3,
+    "status": "new"
+  },
+  {
+    "id": "7f936775-137f-405a-a00a-921d6d1e0f57",
+    "order": "Product 2",
+    "quantity": "15",
+    "status": "new"
+  }
+]

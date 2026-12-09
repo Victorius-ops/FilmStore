@@ -100,14 +100,66 @@ input {
   color: black;
   font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
   font-style: italic;
-  flex-basis: calc(33.33% - 10px);
   border-radius: 46px;
   box-shadow: 2px 4px 10px yellow;
-  padding: 12px;
-  width: min-content;
+  padding: 17px;
   margin: 12px;
+  transition: all 2s;
+  display: flex;
+  flex-direction: column;
+  width: 100%;          
+  max-width: 70%; 
+  min-width: 0;           
   height: fit-content;
-  transition: all 3s;
+  box-sizing: border-box;
+}
+.userCard > * {
+  white-space: nowrap;
+  overflow: hidden;   
+  text-overflow: ellipsis; 
+  max-width: 100%;
+}
+.userCard h3,
+.userCard h4,
+.userCard h5 {
+  margin: 0;
+  white-space: nowrap;     /* Запрет переноса на новую строку */
+  overflow: hidden;        /* Скрытие лишнего текста */
+  text-overflow: ellipsis; /* Троеточие, если текст не влез */
+}
+
+
+.userCard h3 {
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+
+
+.userCard h4 {
+  font-size: 1.05rem;
+  font-weight: normal;
+  opacity: 0.85;
+  margin-bottom: 4px;
+}
+
+.userCard h5 {
+  font-size: 0.9rem;
+  font-weight: normal;
+  opacity: 0.7;
+  margin-bottom: 14px;
+}
+
+.userCard a {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 8px 18px;
+  background: black;
+  color: yellowgreen;
+  text-decoration: none;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 .userCard:hover {
   color: white;
@@ -119,4 +171,138 @@ input {
   padding: 8px;
   margin: 20px;
   text-align: center;
+}
+.UsersLayout {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr); 
+  grid-template-rows: repeat(2, 1fr);    
+  gap: 10px;                             
+}
+
+.userDetails {
+  background: yellowgreen;
+  color: black;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-style: italic;
+  border-radius: 46px;
+  box-shadow: 2px 4px 10px yellow;
+  padding: 24px 32px;
+  margin: 20px auto;
+  
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 550px;      
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+}
+
+
+.userDetails h3,
+.userDetails h4,
+.userDetails h5,
+.userDetails p {
+  margin: 0;
+}
+
+
+.userDetails h3 {
+  font-size: 1.8rem;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.15);
+  padding-bottom: 8px;
+  margin-bottom: 4px;
+}
+
+
+.userDetails h4 {
+  font-size: 1.2rem;
+  opacity: 0.85;
+}
+
+
+.userDetails h5 {
+  font-size: 1.05rem;
+  font-weight: normal;
+  opacity: 0.75;
+}
+
+
+.userDetails p {
+  font-size: 1rem;
+  padding: 8px 14px;
+  background: rgba(0, 0, 0, 0.06); 
+  border-radius: 16px;
+}
+
+
+.userDetails a {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: 12px;
+  padding: 10px 22px;
+  background: black;
+  color: yellowgreen;
+  text-decoration: none;
+  border-radius: 24px;
+  font-weight: bold;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.userDetails a:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+.MainWrapper {
+  display: flex;
+  flex-direction: column;     
+  width: fit-content;
+  gap: 5px;
+  box-sizing: border-box;
+  padding: 19px;
+}
+
+.contacts {
+  background: yellowgreen;
+  color: black;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-style: italic;
+  border-radius: 46px;
+  box-shadow: 2px 4px 10px yellow;
+  padding: 24px 32px;
+  margin: 20px auto;
+
+  /* Адаптивная раскладка кнопок */
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+}
+
+/* Убираем лишние отступы у тегов <p> */
+.contacts p {
+  margin: 0;
+}
+
+/* Стилизуем ссылки <a> как крупные интерактивные кнопки */
+.contacts a {
+  display: inline-block;
+  padding: 12px 28px;
+  background: black;
+  color: yellowgreen;
+  text-decoration: none;
+  border-radius: 26px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.contacts a:hover {
+  transform: scale(1.06);
+  opacity: 0.9;
 }

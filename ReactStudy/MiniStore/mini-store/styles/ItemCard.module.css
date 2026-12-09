@@ -1,0 +1,22 @@
+.card{
+    background-color: goldenrod;
+    border-radius: 20px;
+    width: max-content;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.info{
+    background-color: peachpuff;
+    border-radius: 20px;
+    width: fit-content;
+    height: fit-content;
+    padding: 10px;
+}
+.moreInfo{
+    background-color: lightsalmon;
+    border-radius: 20px;
+    align-items: end;
+    padding: 2px;
+    width: fit-content;
+}

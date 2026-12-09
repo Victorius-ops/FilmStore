@@ -1,0 +1,11 @@
+.startPage{
+display: grid;
+gap: 30px;
+margin: 16px;
+text-align: center;
+background-color: olive;
+color: palegreen;
+border-radius: 40px;
+border: 2px, solid , greenyellow;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

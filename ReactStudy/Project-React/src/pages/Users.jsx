@@ -77,6 +77,7 @@ function UsersList() {
           {catchError && <h2>Последний сохранённый список пользователей:</h2>}
         </div>
       )}
+      <div className="UsersLayout">
       {isLoad ? (
         <h2>Загрузка пользователей</h2>
       ) : (
@@ -91,6 +92,7 @@ function UsersList() {
           </div>
         ))
       )}
+      </div>
     </>
   );
 }

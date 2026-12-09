@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1",
+    "title": "Ноутбук ASUS",
+    "price": 75000,
+    "category": "Ноутбуки",
+    "inStock": true
+  },
+  {
+    "id": "2",
+    "title": "Мышь Logitech",
+    "price": 2500,
+    "category": "Аксессуары",
+    "inStock": false
+  },
+  {
+    "id": "3",
+    "title": "Наушники Xiaomi",
+    "price": 4200,
+    "category": "Наушники",
+    "inStock": true
+  },
+  {
+    "id": "4",
+    "title": "Bluetooth адаптер ",
+    "price": 800,
+    "category": "Перефирия",
+    "inStock": false
+  },
+  {
+    "id": "5",
+    "title": "Корпус Aorus",
+    "price": 8000,
+    "category": "Кейсы",
+    "inStock": false
+  },
+  {
+    "id": "6",
+    "title": "Оперативная память Kingstone DDR5 32GB",
+    "price": 25000,
+    "category": "RAM",
+    "inStock": true
+  },
+  {
+    "id": "a636bf95-826a-4309-8837-c8cce7461393",
+    "title": "DDR 5 SSD 240 GB",
+    "price": "80000",
+    "description": "Сверхбыстрая память нового поколения для игровых ПК",
+    "category": "RAM"
+  }
+]

@@ -1,6 +1,7 @@
 function ContactsList() {
   return (
     <>
+    <div className="contacts">
       <p>
         <a
           href="https://t.me/VLUserProfile"
@@ -19,6 +20,7 @@ function ContactsList() {
           Почта
         </a>
       </p>
+      </div>
     </>
   );
 }

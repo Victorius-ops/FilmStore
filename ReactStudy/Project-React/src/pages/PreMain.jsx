@@ -28,8 +28,9 @@ function PreMain() {
         </>
       ) : (
         <>
+         <h1>Здесь находится приложение для поиска фильмов</h1>
+        <div className="MainWrapper">
           <div className="Catalog">
-            <h1>Здесь находится приложение для поиска фильмов</h1>
             <button className="GoTo">
               <Link to="/Home" className="clear">
                 К фильма
@@ -74,6 +75,7 @@ function PreMain() {
             </button>
           </div>
           <button onClick={() => change()}>Сменить пользователя</button>
+          </div>
         </>
       )}
     </>

@@ -52,7 +52,6 @@ function About() {
 
   return (
     <>
-      <Search />
       <button className="GoTo">
         <Link to="/" className="clear">
           На главную

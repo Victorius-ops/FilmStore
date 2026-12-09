@@ -33,11 +33,11 @@ function Contacts() {
           На главную
         </Link>
       </button>
-      <h3>Контакты:</h3>
       <div>
-        <ContactsList />
         <ProductsComponent />
         <TunsTack />
+        <h3>Контакты:</h3>
+        <ContactsList />
       </div>
     </>
   );
